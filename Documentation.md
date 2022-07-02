@@ -49,7 +49,10 @@ get_gravatar_image_link($email='abcdef@live.com',$size=100);<br/>
 ### Image resize and fit to parent image
 > Syntax
 image_resize_and_fit($container_image,$resize_image,$xs,$yx,$resizePixels);<br/>
-`image_resize_and_fit('https://img.freepik.com/free-photo/grunge-paint-background_1409-1337.jpg?w=2000','https://images.priceoye.pk/google-pixel-5a-5g-pakistan-priceoye-j12jk.jpg',120,80,$resizePixels=900);`
+`image_resize_and_fit('https://img.freepik.com/free-photo/grunge-paint-background_1409-1337.jpg?w=2000','https://images.priceoye.pk/google-pixel-5a-5g-pakistan-priceoye-j12jk.jpg',120,80,$resizePixels=900);`<br/>
+`header('Content-type: image/png');
+imagejpeg($im); //direct output to screen OR
+imagejpeg($im,'OUTPUT.PNG');` //save the image
 
 ### Get Random file from folder
 > Syntax
