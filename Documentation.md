@@ -51,7 +51,7 @@ get_gravatar_image_link($email='abcdef@live.com',$size=100);<br/>
 image_resize_and_fit($container_image,$resize_image,$xs,$yx,$resizePixels);<br/>
 `image_resize_and_fit('https://img.freepik.com/free-photo/grunge-paint-background_1409-1337.jpg?w=2000','https://images.priceoye.pk/google-pixel-5a-5g-pakistan-priceoye-j12jk.jpg',120,80,$resizePixels=900);`
 
-### Image resize and fit to parent image
+### Get Random file from folder
 > Syntax
 get_random_file_from_folder($folder_path);<br/>
 `get_random_files_from_folder('data/myfiles');`
