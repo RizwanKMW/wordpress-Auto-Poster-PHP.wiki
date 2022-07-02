@@ -16,7 +16,7 @@
 wp_create_comment($email,$content,$post_id,$date='Y-m-d H:i:s') <br/>
 `wp_create_comment('abcdef@gmail.com','Nice Product',531,'[2022-06-01 10:55:07]');`
 
-### Create New Comment
+### Reply to Comment
 > Syntax
 wp_create_comment_reply($comment_parent_id,$post_id,$reply,$email = "abcdef@gmail.com",$comment_author="olha",$date='Y-m-d H:i:s') <br/>
 `wp_create_comment_reply(1,1,'hello world',"abcdef@gmail.com","olha",'2022-05-01 12:25:22')`
@@ -46,3 +46,78 @@ is_string_contains($array,$string);<br/>
 get_gravatar_image_link($email='abcdef@live.com',$size=100);<br/>
 `get_gravatar_image_link('filereal@live.com',100);`
 
+### Image resize and fit to parent image
+> Syntax
+image_resize_and_fit($container_image,$resize_image,$xs,$yx,$resizePixels);<br/>
+`image_resize_and_fit('https://img.freepik.com/free-photo/grunge-paint-background_1409-1337.jpg?w=2000','https://images.priceoye.pk/google-pixel-5a-5g-pakistan-priceoye-j12jk.jpg',120,80,$resizePixels=900);`
+
+### Image resize and fit to parent image
+> Syntax
+get_random_file_from_folder($folder_path);<br/>
+`get_random_files_from_folder('data/myfiles');`
+
+### Get random directory from folder
+> Syntax
+get_random_directory($parent_folder=null);<br/>
+`get_random_directory('data/myfiles');`
+
+### Get random names (random names list is in data/first-names.txt)
+> Syntax
+get_random_names($count=3);<br/>
+`get_random_names();`
+
+### Get All users ID'S in array
+> Syntax
+wp_get_users_ids();<br/>
+`wp_get_users_ids()`
+
+### Get One id of random user
+> Syntax
+wp_get_one_random_user_id();<br/>
+`wp_get_one_random_user_id();`
+
+### Update wordpress post modification date to now
+> Syntax
+wp_update_post_modified($id);<br/>
+`wp_update_post_modified(1);`
+
+### Read yaml file from data/yaml.yaml
+> Syntax
+read_config();<br/>
+`read_config();`
+
+### Generate image using PHPImage.php
+> Syntax
+image_generate();<br/>
+`image_generate();`
+
+
+
+***
+
+## CRUD operations on wordpress
+
+### Create/Insert Record to database
+> Syntax
+$obj->wp_db_create_record($table_name,$where); <br/>
+`$obj->wp_db_create_record('wp_posts',array('post_author'=>2));`
+
+### Get records from database
+> Syntax
+wp_db_get_all_results($table_name,$where,$limit);<br/>
+`wp_db_get_all_results('wp_posts',array('post_author'=>2),10);`
+
+### Update records to wordpress
+> Syntax
+wp_db_update_record($table=null,$array=null,$where=null);<br/>
+`wp_db_update_record('wp_posts',array('post_author'=>2)`
+
+### Delete records from database
+> Syntax
+wp_db_delete_record($table=null,$where=null);<br/>
+`wp_db_delete_record('wp_posts',array('post_author'=>44));`
+
+### SQL query insert
+> Syntax
+wp_db_query($sql);<br/>
+wp_db_query("Select * from wp_posts");
