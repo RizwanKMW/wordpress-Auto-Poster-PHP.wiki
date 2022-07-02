@@ -4,7 +4,7 @@
 ## These folder/files are mandatory
 * data/first-names.txt
 * data/vendor for yaml symfony
-* data/handle_images/PHPImage.php
+* data/handle_images/PHPImage.php [Documentation](https://github.com/kus/php-image)
 ***
 ### Create a new post
 > Syntax
