@@ -6,4 +6,5 @@
 * data/vendor for yaml symfony
 * data/handle_images/PHPImage.php
 
-
+> wp_create_post($title,$content,$category,$author=1)
+`wp_create_post('test','test',array(1),[1]);`
